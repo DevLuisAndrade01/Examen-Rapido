@@ -1,0 +1,12 @@
+C:\LuisAndrade_24889\examen rapido\examen rapido\obj\Debug\examen rapido.vbprojAssemblyReference.cache
+C:\LuisAndrade_24889\examen rapido\examen rapido\obj\Debug\examen_rapido.Form1.resources
+C:\LuisAndrade_24889\examen rapido\examen rapido\obj\Debug\examen_rapido.Resources.resources
+C:\LuisAndrade_24889\examen rapido\examen rapido\obj\Debug\examen rapido.vbproj.GenerateResource.cache
+C:\LuisAndrade_24889\examen rapido\examen rapido\obj\Debug\examen rapido.vbproj.CoreCompileInputs.cache
+C:\LuisAndrade_24889\examen rapido\examen rapido\bin\Debug\examen rapido.exe.config
+C:\LuisAndrade_24889\examen rapido\examen rapido\bin\Debug\examen rapido.exe
+C:\LuisAndrade_24889\examen rapido\examen rapido\bin\Debug\examen rapido.pdb
+C:\LuisAndrade_24889\examen rapido\examen rapido\bin\Debug\examen rapido.xml
+C:\LuisAndrade_24889\examen rapido\examen rapido\obj\Debug\examen rapido.exe
+C:\LuisAndrade_24889\examen rapido\examen rapido\obj\Debug\examen rapido.xml
+C:\LuisAndrade_24889\examen rapido\examen rapido\obj\Debug\examen rapido.pdb
